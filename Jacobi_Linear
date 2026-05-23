@@ -1,0 +1,39 @@
+📊 Implementasi Metode Jacobi untuk SPL Linear
+Deskripsi
+Project ini membahas implementasi metode numerik Jacobi untuk menyelesaikan Sistem Persamaan Linear (SPL) dengan 3 variabel secara iteratif.
+Metode Jacobi digunakan untuk memperoleh solusi pendekatan dengan memperbarui nilai variabel berdasarkan nilai iterasi sebelumnya hingga mencapai konvergensi berdasarkan nilai error yang semakin kecil.
+
+Konvergensi
+Proses iterasi dilakukan hingga mendekati stabil pada sekitar iterasi ke-9
+Nilai akhir:
+x₁ ≈ 0.99579
+x₂ ≈ 0.9579
+x₃ ≈ 0.7916
+
+Pengaruh Toleransi Error
+Project ini juga menguji beberapa batas toleransi error:
+Error relatif 0.5%
+Error relatif 0.05%
+Error relatif 0.1%
+Error relatif 0.01%
+
+Semakin kecil toleransi error, semakin banyak iterasi yang dibutuhkan untuk mencapai konvergensi.
+
+Tujuan Project
+Memahami metode Jacobi
+Menyelesaikan SPL 3 variabel secara iteratif
+Menganalisis proses konvergensi
+Mengamati pengaruh error relatif terhadap jumlah iterasi
+Implementasi metode numerik menggunakan Excel
+
+Insight
+Metode Jacobi membutuhkan lebih banyak iterasi untuk mencapai konvergensi dibanding metode Gauss-Seidel, karena semua variabel diperbarui secara serentak menggunakan nilai iterasi sebelumnya.
+
+Tools
+Microsoft Excel
+Metode Numerik
+
+Penutup
+Project ini merupakan latihan implementasi metode numerik untuk memahami proses iteratif dalam penyelesaian sistem persamaan linear serta analisis pengaruh toleransi error terhadap hasil konvergensi.
+
+#MetodeNumerik #Jacobi #SPL #Excel #NumericalMethod #DataAnalysis #Mahasiswa #Portofolio
