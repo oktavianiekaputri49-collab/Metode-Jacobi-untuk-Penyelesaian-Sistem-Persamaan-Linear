@@ -1,0 +1,2 @@
+# Metode-Jacobi-untuk-Penyelesaian-Sistem-Persamaan-Linear
+Dalam project ini dilakukan proses penyelesaian SPL menggunakan metode Jacobi, yaitu dengan memperbarui nilai variabel secara bertahap berdasarkan nilai iterasi sebelumnya hingga mencapai konvergensi dengan error yang semakin kecil. Perhitungan dilakukan menggunakan Microsoft Excel untuk memudahkan analisis setiap iterasi dan perubahan nilai.
